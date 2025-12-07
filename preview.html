@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Preview Your Note | SmileWave</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1 style="margin-bottom: 0">The Final Touch</h1>
+    <p style="text-align: center">This is how your message will appear.</p>
+
+    <main class="preview-wrapper">
+      <div id="final-card-container"></div>
+    </main>
+
+    <div id="action-buttons" style="text-align: center; margin-bottom: 60px">
+      <button
+        type="button"
+        onclick="location.href='customization.html'"
+        style="
+          background-color: transparent;
+          color: var(--text-main);
+          border: 2px solid var(--secondary);
+          margin-right: 10px;
+        "
+      >
+        Edit Note
+      </button>
+      <button type="button" onclick="finalizeShare()">Finalize & Share</button>
+    </div>
+
+    <div
+      id="success-message"
+      style="
+        display: none;
+        text-align: center;
+        padding: 40px;
+        animation: fadeIn 0.5s;
+      "
+    >
+      <h2>Sent with Love!</h2>
+      <p>Your SmileWave note has been delivered successfully.</p>
+      <br />
+      <button onclick="location.href='profile.html'">Go to Profile</button>
+    </div>
+
+    <div id="gift-overlay" class="gift-overlay" style="display: none">
+      <div class="gift-box" onclick="openGift()">
+        <div class="gift-lid"></div>
+      </div>
+      <div class="gift-text">Tap to Open Your Gift</div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

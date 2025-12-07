@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Profile | SmileWave</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="profile-container">
+      <header class="profile-header">
+        <div class="avatar-circle">GT</div>
+        <div class="user-info">
+          <h1 id="display-username">Gayatri Takalikar</h1>
+          <p>SmileWave Creator</p>
+        </div>
+      </header>
+
+      <div class="dashboard-grid">
+        <section class="dashboard-card">
+          <h3>Recent History</h3>
+          <div id="history-list">
+            <p>No recent notes found.</p>
+          </div>
+        </section>
+
+        <section class="dashboard-card">
+          <h3>Scheduled Notes</h3>
+          <ul class="schedule-list">
+            <li>
+              <strong>Birthday Wish for Bestie</strong>
+              <span>Oct 12, 2025 • 12:00 AM</span>
+            </li>
+            <li>
+              <strong>Project Submission Reminder</strong>
+              <span>Dec 10, 2025 • 09:00 AM</span>
+            </li>
+          </ul>
+        </section>
+
+        <section class="dashboard-card">
+          <h3>Settings</h3>
+
+          <label class="setting-item">
+            <span>Username</span>
+            <input
+              type="text"
+              id="username-input"
+              placeholder="Change Name"
+              onchange="updateName(this.value)"
+            />
+          </label>
+
+          <p style="margin-top: 15px; font-weight: bold">App Theme</p>
+          <div class="theme-toggles">
+            <button onclick="applyTheme('light')" class="theme-btn light">
+              Botanical
+            </button>
+            <button onclick="applyTheme('dark')" class="theme-btn dark">
+              Cinematic
+            </button>
+            <button onclick="applyTheme('colorful')" class="theme-btn colorful">
+              Colorful
+            </button>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

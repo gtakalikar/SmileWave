@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Customize Your Note | SmileWave</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Customize Your Note</h1>
+
+    <form action="preview.html">
+      <fieldset id="notes-section">
+        <legend>Your Heartfelt Notes</legend>
+
+        <textarea
+          id="note"
+          name="note1"
+          rows="4"
+          placeholder="Write your first note here..."
+        ></textarea>
+        <br /><br />
+
+        <button
+          type="button"
+          onclick="addNote()"
+          aria-label="Add new note"
+        >
+          + Add Another Note
+        </button>
+      </fieldset>
+
+      <fieldset>
+        <legend>Add Memories</legend>
+        <label for="imageupload">Upload Image:</label>
+        <input type="file" id="imageupload" accept="image/*" />
+
+        <label for="audioupload">Upload Audio:</label>
+        <input
+          type="file"
+          id="audioupload"
+          name="audioupload"
+          accept="audio/*"
+          multiple
+        />
+
+        <label for="videoupload">Upload Video:</label>
+        <input type="file" id="videoupload" name="videoupload" accept="video/*" />
+      </fieldset>
+
+      <fieldset>
+        <legend>Choose an Atmosphere</legend>
+        <label>
+          <input type="radio" name="theme" value="light" checked />
+          Botanical Light (Default) </label
+        ><br />
+        <label>
+          <input type="radio" name="theme" value="dark" />
+          Cinematic Dark </label
+        ><br />
+        <label>
+          <input type="radio" name="theme" value="colorful" />
+          Playful Pink
+        </label>
+      </fieldset>
+
+      <button type="submit" id="finalizeBtn">Finalize & Share</button>
+    </form>
+
+    <script src="script.js"></script>
+  </body>
+</html>
